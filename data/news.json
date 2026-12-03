@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-03T10:47:57.631297+09:00",
+  "updatedAt": "2026-12-04T05:49:40.150228+09:00",
   "count": 10,
   "items": [
+    {
+      "title": "委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて",
+      "pubDate": "2026-12-03T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77767.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "令和８年度第８回化学物質管理に係る専門家検討会を開催します",
+      "pubDate": "2026-12-03T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77694.html",
+      "source": "mhlw"
+    },
     {
       "title": "「第95回 労働政策審議会勤労者生活分科会中小企業退職金共済部会」を開催します（開催案内）",
       "pubDate": "2026-12-02T14:00:00+09:00",
@@ -48,18 +60,6 @@
       "title": "令和８年度 感染症危機管理対応のための厚生労働省エボラ出血熱等対策推進本部訓練を開催します",
       "pubDate": "2026-11-20T21:21:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_77581.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "医薬品安定供給・流通確認システムへの不正アクセスに係る 個人情報の漏えいについて",
-      "pubDate": "2026-11-18T16:30:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77515.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "高齢者に対する肺炎球菌ワクチン及び小児におけるRSウイルス感染症の予防についての議論のまとめ",
-      "pubDate": "2026-11-18T15:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77498.html",
       "source": "mhlw"
     }
   ]
