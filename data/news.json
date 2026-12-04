@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-04T12:59:19.744940+09:00",
+  "updatedAt": "2026-12-04T19:29:42.672160+09:00",
   "count": 10,
   "items": [
+    {
+      "title": "中央最低賃金審議会 (検討小委員会)",
+      "pubDate": "2026-12-04T16:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "インフルエンザの発生状況を更新しました",
+      "pubDate": "2026-12-04T13:55:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
+      "source": "mhlw"
+    },
     {
       "title": "委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて",
       "pubDate": "2026-12-03T14:00:00+09:00",
@@ -33,12 +45,6 @@
       "source": "mhlw"
     },
     {
-      "title": "インフルエンザの発生状況を更新しました",
-      "pubDate": "2026-11-27T13:55:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
-      "source": "mhlw"
-    },
-    {
       "title": "第76回中央最低賃金審議会 資料",
       "pubDate": "2026-11-25T17:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_77641.html",
@@ -48,12 +54,6 @@
       "title": "第134回労働政策審議会労働条件分科会労災保険部会資料",
       "pubDate": "2026-11-24T18:13:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_77622.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第３回「化学物質管理強調月間」を２月に実施",
-      "pubDate": "2026-11-24T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77457.html",
       "source": "mhlw"
     },
     {
