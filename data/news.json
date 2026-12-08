@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-07T21:51:55.981141+09:00",
+  "updatedAt": "2026-12-08T15:57:39.523935+09:00",
   "count": 10,
   "items": [
+    {
+      "title": "認定臨床研究審査委員会申請・情報公開システムへの不正アクセスに係る個人情報の漏えいについて",
+      "pubDate": "2026-12-07T20:03:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77887.html",
+      "source": "mhlw"
+    },
     {
       "title": "中央最低賃金審議会 (検討小委員会)",
       "pubDate": "2026-12-04T16:00:00+09:00",
@@ -54,12 +60,6 @@
       "title": "第134回労働政策審議会労働条件分科会労災保険部会資料",
       "pubDate": "2026-11-24T18:13:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_77622.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第３回「化学物質管理強調月間」を２月に実施",
-      "pubDate": "2026-11-24T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77457.html",
       "source": "mhlw"
     }
   ]
