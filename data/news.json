@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-11T02:50:37.466650+09:00",
-  "count": 8,
+  "updatedAt": "2026-12-11T19:45:16.416030+09:00",
+  "count": 9,
   "items": [
+    {
+      "title": "令和８年度リスクコミュニケーション「ゼロから始める！化学物質管理セミナー」の開催について",
+      "pubDate": "2026-12-11T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77424.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "インフルエンザの発生状況を更新しました",
+      "pubDate": "2026-12-11T13:55:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
+      "source": "mhlw"
+    },
     {
       "title": "認定臨床研究審査委員会申請・情報公開システムへの不正アクセスに係る個人情報の漏えいについて",
       "pubDate": "2026-12-07T20:03:00+09:00",
@@ -12,12 +24,6 @@
       "title": "中央最低賃金審議会 (検討小委員会)",
       "pubDate": "2026-12-04T16:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "インフルエンザの発生状況を更新しました",
-      "pubDate": "2026-12-04T13:55:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
       "source": "mhlw"
     },
     {
