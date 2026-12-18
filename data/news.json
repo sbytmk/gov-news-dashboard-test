@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-18T09:06:43.994123+09:00",
-  "count": 7,
+  "updatedAt": "2026-12-18T18:16:05.776328+09:00",
+  "count": 9,
   "items": [
+    {
+      "title": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
+      "pubDate": "2026-12-18T17:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78151.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "介護サービス情報公表システム及び電子請求受付システムへの不正アクセス事案について",
+      "pubDate": "2026-12-18T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78152.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "インフルエンザの発生状況を更新しました",
+      "pubDate": "2026-12-18T13:55:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
+      "source": "mhlw"
+    },
     {
       "title": "「第96回 労働政策審議会勤労者生活分科会中小企業退職金共済部会」を開催します（開催案内）",
       "pubDate": "2026-12-16T14:00:00+09:00",
@@ -24,12 +42,6 @@
       "title": "令和８年度リスクコミュニケーション「ゼロから始める！化学物質管理セミナー」の開催について",
       "pubDate": "2026-12-11T14:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_77424.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "インフルエンザの発生状況を更新しました",
-      "pubDate": "2026-12-11T13:55:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
       "source": "mhlw"
     },
     {
